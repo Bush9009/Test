@@ -1,0 +1,25 @@
+﻿Title,Epic,Sprint,Owner,Status
+"The backend data model will be designed first with controlled, incremental migrations per sprint to reduce risk",Data,Cross- Sprint ,Ali,Not Started
+Clean data extraction and import processes to ensure completeness and accuracy,Data,Cross- Sprint ,Ali,Not Started
+Legacy tagging metadata to be imported. ,Data,Cross- Sprint ,Ali,Not Started
+Disater recovery is in place,Data,Cross- Sprint ,Ali,Not Started
+Update already built Explore pages,Landing Page  Search,Sprint 0,Ali,Not Started
+Add explore tab or hide it and share the link with beta users and add password gate within the current browser session,Landing Page  Search,Sprint 0,Ali,Not Started
+"User can search across titles, speaker and tags cross conference for the content availble in Echo",Landing Page  Search,Sprint 0,Ali,Not Started
+User can change playback speed,Video features,Sprint 0,Ali,Not Started
+User can read subtitles in English,Video features,Sprint 0,Ali,Not Started
+"Access Control: 
+Always available for Members
+Available to members after 1 year
+Workshops are only available to attendees 
+",Access,Sprint 0,Ali,Not Started
+"Add a bar header at the top that says “Explore is a Beta Feature, and the upload/remediation of legacy content (<2025) is ongoing. If you notice an error, please report to support @ismrm.org.",Landing Page  Search,Sprint 0,Ali,Not Started
+Testing the Explore page and get the feedback,Testing,Sprint 0,,
+Get the list of videos from Education Committee,Content Collection,Sprint 1,,
+"Collect presentation ID, titles and Years",Content Collection,Sprint 1,,
+Import collected vidoe,Content Collection,Sprint 1,,
+Playlist Level role (editor/ curator/viewer/chair who will approve the content),Content Collection,Sprint 1,,
+Permission Enforcement ,Content Collection,Sprint 1,,
+"Finalize the roles, who can create, edit, approve the play list",Content Collection,Sprint 1,,
+Individual logins for editors (No shared login),Content Collection,Sprint 1,,
+User can fast-forward preview when hovering over a transcript(transcript-based navigation with clickable timestamps to improve video navigation),Content Collection,Sprint 1,,
